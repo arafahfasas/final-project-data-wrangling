@@ -182,7 +182,6 @@ pip install pandas numpy matplotlib seaborn jupyter
 ### Rasya Farid Hartadi
 1. Mengerjakan Task D dan F
 2. Mengedit video presentasi 
-3. Mendesain PPT
 
 ## 7. Link Kaggle
 https://www.kaggle.com/datasets/rasyafarid/spotify-songs-cleaned-dataset
