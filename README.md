@@ -15,6 +15,8 @@ Proyek data wrangling end-to-end pada dataset fitur audio lagu Spotify, mulai da
 3. [Metodologi](#3-metodologi)
 4. [Temuan Utama](#4-temuan-utama)
 5. [Reproducibility](#5-reproducibility)
+6. [Kontribusi Anggota](#6-kontribusi-anggota)
+7. [Link Kaggle](#7-link-kaggle)
 
 ---
 
