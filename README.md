@@ -184,4 +184,4 @@ pip install pandas numpy matplotlib seaborn jupyter
 2. Mengedit video presentasi 
 
 ## 7. Link Kaggle
-https://www.kaggle.com/datasets/rasyafarid/spotify-songs-cleaned-dataset
+[https://www.kaggle.com/datasets/rasyafarid/spotify-songs-cleaned-dataset](https://www.kaggle.com/datasets/rasyafarid/spotify-genre-data)
