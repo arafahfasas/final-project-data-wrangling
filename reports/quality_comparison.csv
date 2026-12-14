@@ -1,0 +1,8 @@
+indicator,before_raw,after_main,after_unique,notes
+Total Baris (Observations),32833.0,32833.0,28356.0,df_main mempertahankan seluruh baris; df_unique melakukan deduplikasi track_id
+Total Kolom (Variables),23.0,28.0,28.0,"Penambahan 5 fitur turunan (release_year, release_decade, duration_min, dll.)"
+Missing Cells,15.0,1.0,1.0,15 sel teks kosong diisi 'Unknown'; 1 nilai tempo <= 0 dikonversi menjadi NaN
+Completeness (%),99.998,99.9999,99.9999,Meningkat mendekati 100% (menyisakan 1 NaN tempo sesuai keputusan tim)
+Uniqueness track_id (%),86.36,86.36,100.0,4.477 duplikat lintas playlist dihapus pada dataset lagu unik
+Validity tempo > 0 (%),99.997,100.0,100.0,1 nilai tempo tidak valid (0 BPM) telah ditangani menjadi NaN
+Date Format Consistency (%),94.26,100.0,100.0,3 format tanggal campuran diseragamkan menjadi release_year & release_decade
