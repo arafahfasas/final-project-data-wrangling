@@ -179,9 +179,12 @@ pip install pandas numpy matplotlib seaborn jupyter
 ### Muhamad Arafah Dinejad Fasas NRP 5052251015
 1. Mengerjakan Task A, B, C, dan E
 2. Mendesain PPT
-### Rasya Farid Hartadi
+### Rasya Farid Hartadi NRP 5052251043
 1. Mengerjakan Task D dan F
 2. Mengedit video presentasi 
 
 ## 7. Link Kaggle
 [https://www.kaggle.com/datasets/rasyafarid/spotify-songs-cleaned-dataset](https://www.kaggle.com/datasets/rasyafarid/spotify-genre-data)
+
+## DISCLAIMER PENGGUNAAN AI
+Kelompok kami menerima bantuan AI dalam hal-hal terkait teknis program seperti sintaks. Tetapi, seluruh pengambilan keputusan terkait langkah-langkah data wrangling dan penyusunan masalah analitis itu datang dari kami sendiri.
