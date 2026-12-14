@@ -1,7 +1,7 @@
-check_id,check_name,target_dataset,status,details
-VAL-01,Required Columns Exist,data_bersih_utama & data_bersih_lagu_unik,PASS,Seluruh 28 kolom wajib dan turunan tersedia
-VAL-02,Data Types Correct,data_bersih_utama & data_bersih_lagu_unik,PASS,release_year bertipe int64; fitur audio dan durasi bertipe float64
-VAL-03,Domain Constraints Satisfied,data_bersih_utama & data_bersih_lagu_unik,PASS,"Fitur [0,1] valid, popularity [0,100], tempo non-NaN > 0 (0 baris tempo <= 0)"
-VAL-04,Unique Track Identifiers,data_bersih_lagu_unik,PASS,28356 track_id unik dari 28356 baris (100% unik)
-VAL-05,Derived Variables Internal Consistency,data_bersih_utama & data_bersih_lagu_unik,PASS,Selisih energy_minus_valence dan instrumental_minus_speech konsisten hingga 4 desimal (toleransi < 1e-4)
-VAL-06,Integration Structure Preserved,integrated_genre_trends,PASS,43 kombinasi genre x dekade tergabung utuh tanpa missing values
+check_name,target_dataset,status,details
+Required Columns Exist,data_bersih_utama & data_bersih_lagu_unik,PASS,Seluruh 28 kolom wajib dan turunan tersedia
+Data Types Correct,data_bersih_utama & data_bersih_lagu_unik,PASS,release_year bertipe int64; fitur audio dan durasi bertipe float64
+Domain Constraints Satisfied,data_bersih_utama & data_bersih_lagu_unik,PASS,"Fitur [0,1] valid, popularity [0,100], tempo non-NaN > 0 (0 baris tempo <= 0)"
+Unique Track Identifiers,data_bersih_lagu_unik,PASS,28356 track_id unik dari 28356 baris (100% unik)
+Derived Variables Internal Consistency,data_bersih_utama & data_bersih_lagu_unik,PASS,Selisih energy_minus_valence dan instrumental_minus_speech konsisten hingga 4 desimal (toleransi < 1e-4)
+Integration Structure Preserved,integrated_genre_trends,PASS,43 kombinasi genre x dekade tergabung utuh tanpa missing values
