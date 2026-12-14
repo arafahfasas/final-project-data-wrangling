@@ -187,4 +187,4 @@ pip install pandas numpy matplotlib seaborn jupyter
 [https://www.kaggle.com/datasets/rasyafarid/spotify-songs-cleaned-dataset](https://www.kaggle.com/datasets/rasyafarid/spotify-genre-data)
 
 ## DISCLAIMER PENGGUNAAN AI
-Kelompok kami menerima bantuan AI dalam hal-hal terkait teknis program seperti sintaks. Tetapi, seluruh pengambilan keputusan terkait langkah-langkah data wrangling dan penyusunan masalah analitis itu datang dari kami sendiri.
+Kelompok kami menerima bantuan AI dalam aspek terkait teknis program seperti penulisan sintaks. Tetapi, seluruh pengambilan keputusan terkait langkah-langkah data wrangling dan penyusunan masalah analitis itu sepenuhnya datang dari kami sendiri.
